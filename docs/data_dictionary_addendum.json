@@ -1,0 +1,50 @@
+{
+  "purpose": "Effective data-dictionary extension for provenance and derivation fields already present in the authoritative fact CSVs. The eight authoritative source CSVs remain unchanged.",
+  "fields": [
+    {
+      "table_name": "fact_quarterly_company",
+      "column_name": "source_financial_id",
+      "data_type": "text",
+      "grain": "one row per quarter",
+      "definition": "Foreign key identifying the authoritative financial disclosure used for the quarterly company measures.",
+      "unit_or_format": "source_registry.source_id",
+      "source_or_derivation": "Direct reference to source_registry"
+    },
+    {
+      "table_name": "fact_quarterly_company",
+      "column_name": "source_operations_id",
+      "data_type": "text",
+      "grain": "one row per quarter",
+      "definition": "Foreign key identifying the authoritative operations release used for quarterly energy deployment measures.",
+      "unit_or_format": "source_registry.source_id",
+      "source_or_derivation": "Direct reference to source_registry"
+    },
+    {
+      "table_name": "fact_vehicle_operations",
+      "column_name": "source_id",
+      "data_type": "text",
+      "grain": "one row per quarter and model group",
+      "definition": "Foreign key identifying the authoritative Tesla vehicle production and deliveries release.",
+      "unit_or_format": "source_registry.source_id",
+      "source_or_derivation": "Direct reference to source_registry"
+    },
+    {
+      "table_name": "fact_geographic_revenue",
+      "column_name": "derivation_note",
+      "data_type": "text",
+      "grain": "one row per quarter and geography",
+      "definition": "Human-readable derivation and provenance note; populated when derived_flag is true.",
+      "unit_or_format": "text",
+      "source_or_derivation": "Direct metadata field; Q4 2025 records describe FY2025 less 9M 2025 derivation"
+    },
+    {
+      "table_name": "fact_geographic_revenue",
+      "column_name": "source_id",
+      "data_type": "text",
+      "grain": "one row per quarter and geography",
+      "definition": "Foreign key identifying the authoritative geographic-revenue disclosure or registered derivation source.",
+      "unit_or_format": "source_registry.source_id",
+      "source_or_derivation": "Direct reference to source_registry"
+    }
+  ]
+}

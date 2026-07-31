@@ -1,0 +1,19 @@
+TESLA OPERATIONS EFFICIENCY TABLEAU PROJECT
+
+Project scope:
+- Story: Operations efficiency
+- Depth: 3 dashboard pages
+- Style: Tesla-like minimal
+- Balance: Operations + financial performance
+
+Reference files:
+  docs/PROJECT_DIRECTION.md
+  docs/DATA_SCHEMA.md
+  tableau/WORKBOOK_GUIDE.md
+  validation/data_validation.md
+  data/source_registry.csv
+  data/data_dictionary.csv
+
+Data window: Q1 2025 through Q2 2026.
+Open the packaged workbook:
+  tableau/tesla_operations_efficiency.twbx

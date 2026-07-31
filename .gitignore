@@ -1,0 +1,16 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environments and caches
+.python/
+__pycache__/
+*.py[cod]
+node_modules/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+~$*

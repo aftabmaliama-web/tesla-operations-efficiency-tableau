@@ -1,0 +1,558 @@
+{
+  "validated_at_utc": "2026-07-31T20:02:06.028Z",
+  "dataset_window": "2025Q1-2026Q2",
+  "overall_status": "PASS",
+  "status_counts": {
+    "PASS": 47,
+    "WARN": 0,
+    "FAIL": 0
+  },
+  "row_counts": {
+    "dim_period": 6,
+    "dim_model_group": 2,
+    "dim_geography": 3,
+    "fact_quarterly_company": 6,
+    "fact_vehicle_operations": 12,
+    "fact_geographic_revenue": 18,
+    "source_registry": 12,
+    "data_dictionary": 23,
+    "data_dictionary_addendum": 5
+  },
+  "checks": [
+    {
+      "id": "source_csv.integrity_lock",
+      "category": "Source integrity",
+      "status": "PASS",
+      "details": "all 8 authoritative source CSVs match the approved SHA-256 lock"
+    },
+    {
+      "id": "dim_period.schema",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "dim_period.csv: expected 7 columns found"
+    },
+    {
+      "id": "dim_period.row_width",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "6 data rows have consistent width"
+    },
+    {
+      "id": "dim_period.required_values",
+      "category": "Completeness",
+      "status": "PASS",
+      "details": "no missing required values"
+    },
+    {
+      "id": "dim_period.unique_key",
+      "category": "Keys",
+      "status": "PASS",
+      "details": "unique key: quarter_id"
+    },
+    {
+      "id": "dim_model_group.schema",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "dim_model_group.csv: expected 2 columns found"
+    },
+    {
+      "id": "dim_model_group.row_width",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "2 data rows have consistent width"
+    },
+    {
+      "id": "dim_model_group.required_values",
+      "category": "Completeness",
+      "status": "PASS",
+      "details": "no missing required values"
+    },
+    {
+      "id": "dim_model_group.unique_key",
+      "category": "Keys",
+      "status": "PASS",
+      "details": "unique key: model_group_id"
+    },
+    {
+      "id": "dim_geography.schema",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "dim_geography.csv: expected 2 columns found"
+    },
+    {
+      "id": "dim_geography.row_width",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "3 data rows have consistent width"
+    },
+    {
+      "id": "dim_geography.required_values",
+      "category": "Completeness",
+      "status": "PASS",
+      "details": "no missing required values"
+    },
+    {
+      "id": "dim_geography.unique_key",
+      "category": "Keys",
+      "status": "PASS",
+      "details": "unique key: geography_id"
+    },
+    {
+      "id": "fact_quarterly_company.schema",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "fact_quarterly_company.csv: expected 16 columns found"
+    },
+    {
+      "id": "fact_quarterly_company.row_width",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "6 data rows have consistent width"
+    },
+    {
+      "id": "fact_quarterly_company.required_values",
+      "category": "Completeness",
+      "status": "PASS",
+      "details": "no missing required values"
+    },
+    {
+      "id": "fact_quarterly_company.unique_key",
+      "category": "Keys",
+      "status": "PASS",
+      "details": "unique key: quarter_id"
+    },
+    {
+      "id": "fact_vehicle_operations.schema",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "fact_vehicle_operations.csv: expected 6 columns found"
+    },
+    {
+      "id": "fact_vehicle_operations.row_width",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "12 data rows have consistent width"
+    },
+    {
+      "id": "fact_vehicle_operations.required_values",
+      "category": "Completeness",
+      "status": "PASS",
+      "details": "no missing required values"
+    },
+    {
+      "id": "fact_vehicle_operations.unique_key",
+      "category": "Keys",
+      "status": "PASS",
+      "details": "unique key: quarter_id + model_group_id"
+    },
+    {
+      "id": "fact_geographic_revenue.schema",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "fact_geographic_revenue.csv: expected 6 columns found"
+    },
+    {
+      "id": "fact_geographic_revenue.row_width",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "18 data rows have consistent width"
+    },
+    {
+      "id": "fact_geographic_revenue.required_values",
+      "category": "Completeness",
+      "status": "PASS",
+      "details": "no missing required values"
+    },
+    {
+      "id": "fact_geographic_revenue.unique_key",
+      "category": "Keys",
+      "status": "PASS",
+      "details": "unique key: quarter_id + geography_id"
+    },
+    {
+      "id": "source_registry.schema",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "source_registry.csv: expected 7 columns found"
+    },
+    {
+      "id": "source_registry.row_width",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "12 data rows have consistent width"
+    },
+    {
+      "id": "source_registry.required_values",
+      "category": "Completeness",
+      "status": "PASS",
+      "details": "no missing required values"
+    },
+    {
+      "id": "source_registry.unique_key",
+      "category": "Keys",
+      "status": "PASS",
+      "details": "unique key: source_id"
+    },
+    {
+      "id": "data_dictionary.schema",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "data_dictionary.csv: expected 7 columns found"
+    },
+    {
+      "id": "data_dictionary.row_width",
+      "category": "Schema",
+      "status": "PASS",
+      "details": "23 data rows have consistent width"
+    },
+    {
+      "id": "data_dictionary.required_values",
+      "category": "Completeness",
+      "status": "PASS",
+      "details": "no missing required values"
+    },
+    {
+      "id": "data_dictionary.unique_key",
+      "category": "Keys",
+      "status": "PASS",
+      "details": "unique key: table_name + column_name"
+    },
+    {
+      "id": "all.numeric_types",
+      "category": "Types",
+      "status": "PASS",
+      "details": "all configured numeric fields parse as finite numbers"
+    },
+    {
+      "id": "facts.dimension_foreign_keys",
+      "category": "Keys",
+      "status": "PASS",
+      "details": "no orphan period, model-group, or geography keys"
+    },
+    {
+      "id": "facts.source_ids",
+      "category": "Sources",
+      "status": "PASS",
+      "details": "all fact source IDs exist in source_registry.csv and match their intended dataset"
+    },
+    {
+      "id": "facts.grain_completeness",
+      "category": "Completeness",
+      "status": "PASS",
+      "details": "each quarter has 1 company row, 2 model-group rows, and 3 geography rows"
+    },
+    {
+      "id": "facts.percentage_bounds",
+      "category": "Economic validity",
+      "status": "PASS",
+      "details": "lease-accounting shares are 0%-100%; reported margins are within plausible percentage bounds"
+    },
+    {
+      "id": "facts.impossible_negatives",
+      "category": "Economic validity",
+      "status": "PASS",
+      "details": "no negative vehicle volumes, revenues, capex spend, cash, or energy deployments"
+    },
+    {
+      "id": "geography.derived_metadata",
+      "category": "Derived values",
+      "status": "PASS",
+      "details": "derived_flag is valid and every derived geography row has a derivation note"
+    },
+    {
+      "id": "dim_period.sequence",
+      "category": "Dimensions",
+      "status": "PASS",
+      "details": "quarter IDs, sort keys, and Q1 2025-Q2 2026 sequence are consistent"
+    },
+    {
+      "id": "vehicles.disclosed_totals",
+      "category": "Reconciliation",
+      "status": "PASS",
+      "details": "model-group production and deliveries sum exactly to Tesla's disclosed quarterly totals for all 6 quarters"
+    },
+    {
+      "id": "geography.total_revenue",
+      "category": "Reconciliation",
+      "status": "PASS",
+      "details": "geographic revenue sums exactly to total company revenue for all 6 quarters"
+    },
+    {
+      "id": "company.financial_reconciliations",
+      "category": "Reconciliation",
+      "status": "PASS",
+      "details": "revenue components, FCF, margins (within 0.05 pp rounding tolerance), and energy deployments reconcile for all quarters"
+    },
+    {
+      "id": "company.2026q2_fcf",
+      "category": "Reconciliation",
+      "status": "PASS",
+      "details": "Q2 2026: -1092 = 4,697 operating cash flow - 5,789 capex (USD millions)"
+    },
+    {
+      "id": "data_dictionary.addendum",
+      "category": "Documentation",
+      "status": "PASS",
+      "details": "five complete provenance/derivation definitions extend the effective dictionary"
+    },
+    {
+      "id": "data_dictionary.fact_coverage",
+      "category": "Documentation",
+      "status": "PASS",
+      "details": "all fact-table columns are documented across 23 authoritative dictionary rows plus 5 addendum rows"
+    }
+  ],
+  "vehicle_reconciliations": [
+    {
+      "quarter_id": "2025Q1",
+      "source_id": "OPS_2025Q1",
+      "production_sum": 362615,
+      "disclosed_production_total": 362615,
+      "production_delta": 0,
+      "deliveries_sum": 336681,
+      "disclosed_delivery_total": 336681,
+      "delivery_delta": 0,
+      "source_url": "https://ir.tesla.com/press-release/tesla-first-quarter-2025-production-deliveries-and-deployments"
+    },
+    {
+      "quarter_id": "2025Q2",
+      "source_id": "OPS_2025Q2",
+      "production_sum": 410244,
+      "disclosed_production_total": 410244,
+      "production_delta": 0,
+      "deliveries_sum": 384122,
+      "disclosed_delivery_total": 384122,
+      "delivery_delta": 0,
+      "source_url": "https://ir.tesla.com/press-release/tesla-second-quarter-2025-production-deliveries-deployments"
+    },
+    {
+      "quarter_id": "2025Q3",
+      "source_id": "OPS_2025Q3",
+      "production_sum": 447450,
+      "disclosed_production_total": 447450,
+      "production_delta": 0,
+      "deliveries_sum": 497099,
+      "disclosed_delivery_total": 497099,
+      "delivery_delta": 0,
+      "source_url": "https://ir.tesla.com/press-release/tesla-third-quarter-2025-production-deliveries-deployments"
+    },
+    {
+      "quarter_id": "2025Q4",
+      "source_id": "OPS_2025Q4",
+      "production_sum": 434358,
+      "disclosed_production_total": 434358,
+      "production_delta": 0,
+      "deliveries_sum": 418227,
+      "disclosed_delivery_total": 418227,
+      "delivery_delta": 0,
+      "source_url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments"
+    },
+    {
+      "quarter_id": "2026Q1",
+      "source_id": "OPS_2026Q1",
+      "production_sum": 408386,
+      "disclosed_production_total": 408386,
+      "production_delta": 0,
+      "deliveries_sum": 358023,
+      "disclosed_delivery_total": 358023,
+      "delivery_delta": 0,
+      "source_url": "https://ir.tesla.com/press-release/tesla-first-quarter-2026-production-deliveries-and-deployments"
+    },
+    {
+      "quarter_id": "2026Q2",
+      "source_id": "OPS_2026Q2",
+      "production_sum": 451758,
+      "disclosed_production_total": 451758,
+      "production_delta": 0,
+      "deliveries_sum": 480126,
+      "disclosed_delivery_total": 480126,
+      "delivery_delta": 0,
+      "source_url": "https://ir.tesla.com/press-release/tesla-second-quarter-2026-production-deliveries-and-deployments"
+    }
+  ],
+  "geographic_reconciliations": [
+    {
+      "quarter_id": "2025Q1",
+      "geographic_revenue_sum_m": 19335,
+      "total_company_revenue_m": 19335,
+      "delta_m": 0
+    },
+    {
+      "quarter_id": "2025Q2",
+      "geographic_revenue_sum_m": 22496,
+      "total_company_revenue_m": 22496,
+      "delta_m": 0
+    },
+    {
+      "quarter_id": "2025Q3",
+      "geographic_revenue_sum_m": 28095,
+      "total_company_revenue_m": 28095,
+      "delta_m": 0
+    },
+    {
+      "quarter_id": "2025Q4",
+      "geographic_revenue_sum_m": 24901,
+      "total_company_revenue_m": 24901,
+      "delta_m": 0
+    },
+    {
+      "quarter_id": "2026Q1",
+      "geographic_revenue_sum_m": 22387,
+      "total_company_revenue_m": 22387,
+      "delta_m": 0
+    },
+    {
+      "quarter_id": "2026Q2",
+      "geographic_revenue_sum_m": 28236,
+      "total_company_revenue_m": 28236,
+      "delta_m": 0
+    }
+  ],
+  "company_reconciliations": [
+    {
+      "quarter_id": "2025Q1",
+      "revenue_components_m": 19335,
+      "total_revenue_m": 19335,
+      "revenue_delta_m": 0,
+      "calculated_fcf_m": 664,
+      "reported_fcf_m": 664,
+      "fcf_delta_m": 0,
+      "calculated_gross_margin_pct": 16.3072,
+      "dataset_gross_margin_pct": 16.3,
+      "gross_margin_delta_pp": 0.0072,
+      "calculated_operating_margin_pct": 2.0636,
+      "dataset_operating_margin_pct": 2.1,
+      "operating_margin_delta_pp": -0.0364,
+      "energy_deployment_gwh": 10.4,
+      "disclosed_energy_deployment_gwh": 10.4,
+      "energy_delta_gwh": 0
+    },
+    {
+      "quarter_id": "2025Q2",
+      "revenue_components_m": 22496,
+      "total_revenue_m": 22496,
+      "revenue_delta_m": 0,
+      "calculated_fcf_m": 146,
+      "reported_fcf_m": 146,
+      "fcf_delta_m": 0,
+      "calculated_gross_margin_pct": 17.2386,
+      "dataset_gross_margin_pct": 17.2,
+      "gross_margin_delta_pp": 0.0386,
+      "calculated_operating_margin_pct": 4.103,
+      "dataset_operating_margin_pct": 4.1,
+      "operating_margin_delta_pp": 0.003,
+      "energy_deployment_gwh": 9.6,
+      "disclosed_energy_deployment_gwh": 9.6,
+      "energy_delta_gwh": 0
+    },
+    {
+      "quarter_id": "2025Q3",
+      "revenue_components_m": 28095,
+      "total_revenue_m": 28095,
+      "revenue_delta_m": 0,
+      "calculated_fcf_m": 3990,
+      "reported_fcf_m": 3990,
+      "fcf_delta_m": 0,
+      "calculated_gross_margin_pct": 17.989,
+      "dataset_gross_margin_pct": 18,
+      "gross_margin_delta_pp": -0.011,
+      "calculated_operating_margin_pct": 5.7804,
+      "dataset_operating_margin_pct": 5.8,
+      "operating_margin_delta_pp": -0.0196,
+      "energy_deployment_gwh": 12.5,
+      "disclosed_energy_deployment_gwh": 12.5,
+      "energy_delta_gwh": 0
+    },
+    {
+      "quarter_id": "2025Q4",
+      "revenue_components_m": 24901,
+      "total_revenue_m": 24901,
+      "revenue_delta_m": 0,
+      "calculated_fcf_m": 1420,
+      "reported_fcf_m": 1420,
+      "fcf_delta_m": 0,
+      "calculated_gross_margin_pct": 20.1157,
+      "dataset_gross_margin_pct": 20.1,
+      "gross_margin_delta_pp": 0.0157,
+      "calculated_operating_margin_pct": 5.6584,
+      "dataset_operating_margin_pct": 5.7,
+      "operating_margin_delta_pp": -0.0416,
+      "energy_deployment_gwh": 14.2,
+      "disclosed_energy_deployment_gwh": 14.2,
+      "energy_delta_gwh": 0
+    },
+    {
+      "quarter_id": "2026Q1",
+      "revenue_components_m": 22387,
+      "total_revenue_m": 22387,
+      "revenue_delta_m": 0,
+      "calculated_fcf_m": 1444,
+      "reported_fcf_m": 1444,
+      "fcf_delta_m": 0,
+      "calculated_gross_margin_pct": 21.0837,
+      "dataset_gross_margin_pct": 21.1,
+      "gross_margin_delta_pp": -0.0163,
+      "calculated_operating_margin_pct": 4.2033,
+      "dataset_operating_margin_pct": 4.2,
+      "operating_margin_delta_pp": 0.0033,
+      "energy_deployment_gwh": 8.8,
+      "disclosed_energy_deployment_gwh": 8.8,
+      "energy_delta_gwh": 0
+    },
+    {
+      "quarter_id": "2026Q2",
+      "revenue_components_m": 28236,
+      "total_revenue_m": 28236,
+      "revenue_delta_m": 0,
+      "calculated_fcf_m": -1092,
+      "reported_fcf_m": -1092,
+      "fcf_delta_m": 0,
+      "calculated_gross_margin_pct": 16.826,
+      "dataset_gross_margin_pct": 16.826,
+      "gross_margin_delta_pp": 0,
+      "calculated_operating_margin_pct": 1.4095,
+      "dataset_operating_margin_pct": 1.41,
+      "operating_margin_delta_pp": -0.0005,
+      "energy_deployment_gwh": 13.5,
+      "disclosed_energy_deployment_gwh": 13.5,
+      "energy_delta_gwh": 0
+    }
+  ],
+  "derived_fields": [
+    {
+      "table": "fact_geographic_revenue",
+      "period": "2025Q4",
+      "fields": "revenue_m (3 geography rows)",
+      "derivation": "FY2025 geographic revenue less nine-month 2025 geographic revenue",
+      "source_id": "GEO_2025_10K_DERIVED"
+    },
+    {
+      "table": "fact_quarterly_company",
+      "period": "2026Q2",
+      "fields": "operating_cash_flow_m, capex_m",
+      "derivation": "H1 2026 disclosed value less Q1 2026 disclosed value",
+      "source_id": "FIN_Q2_2026_10Q"
+    },
+    {
+      "table": "fact_quarterly_company",
+      "period": "2026Q2",
+      "fields": "free_cash_flow_m",
+      "derivation": "quarterly operating cash flow less quarterly capex",
+      "source_id": "FIN_Q2_2026_10Q"
+    },
+    {
+      "table": "fact_quarterly_company",
+      "period": "2026Q2",
+      "fields": "gross_margin_pct, operating_margin_pct",
+      "derivation": "reported profit or income divided by reported total revenue",
+      "source_id": "FIN_Q2_2026_10Q"
+    }
+  ],
+  "caveats": [
+    "gross_margin_pct and operating_margin_pct are stored as percentage points (for example 16.3 means 16.3%), not decimal fractions; Tableau formatting must not multiply them by 100.",
+    "Q4 2025 geography is derived and explicitly flagged; do not visually present it as directly disclosed quarterly geography.",
+    "Q2 2026 free cash flow is negative but economically valid and must not be rejected by nonnegative-value checks.",
+    "Q2 2026 FCF is -1092 USD millions and reconciles to OCF less capex.",
+    "Automotive Revenue per Delivery Proxy is a derived proxy and must not be labeled ASP."
+  ]
+}

@@ -1,0 +1,24 @@
+table_name,column_name,data_type,grain,definition,unit_or_format,source_or_derivation
+fact_quarterly_company,quarter_id,text,one row per quarter,Quarter foreign key,YYYYQ#,dim_period
+fact_quarterly_company,automotive_revenue_m,number,one row per quarter,Total automotive revenues,USD millions,Tesla financial disclosures
+fact_quarterly_company,total_revenue_m,number,one row per quarter,Total company revenues,USD millions,Tesla financial disclosures
+fact_quarterly_company,energy_revenue_m,number,one row per quarter,Energy generation and storage revenue,USD millions,Tesla financial disclosures
+fact_quarterly_company,services_other_revenue_m,number,one row per quarter,Services and other revenue,USD millions,Tesla financial disclosures
+fact_quarterly_company,gross_profit_m,number,one row per quarter,Total gross profit,USD millions,Tesla financial disclosures
+fact_quarterly_company,gross_margin_pct,number,one row per quarter,Total GAAP gross margin,percent,Q2 2026 calculated gross profit / revenue; prior quarters disclosed
+fact_quarterly_company,operating_income_m,number,one row per quarter,Income from operations,USD millions,Tesla financial disclosures
+fact_quarterly_company,operating_margin_pct,number,one row per quarter,Operating margin,percent,Q2 2026 calculated operating income / revenue; prior quarters disclosed
+fact_quarterly_company,operating_cash_flow_m,number,one row per quarter,Net cash provided by operating activities,USD millions,Q2 2026 derived as H1 minus Q1
+fact_quarterly_company,capex_m,number,one row per quarter,Capital expenditures as positive spend amount,USD millions,Q2 2026 derived as H1 minus Q1
+fact_quarterly_company,free_cash_flow_m,number,one row per quarter,Operating cash flow less capex,USD millions,Q2 2026 derived from quarterly OCF and capex
+fact_quarterly_company,cash_and_short_term_investments_m,number,one row per quarter,Cash cash equivalents and short-term investments at quarter end,USD millions,Tesla disclosures
+fact_quarterly_company,energy_storage_deployed_gwh,number,one row per quarter,Energy storage deployments,GWh,Tesla production and delivery releases
+fact_vehicle_operations,quarter_id,text,one row per quarter-model group,Quarter foreign key,YYYYQ#,dim_period
+fact_vehicle_operations,model_group_id,text,one row per quarter-model group,Vehicle model group foreign key,M3Y or OTHER,dim_model_group
+fact_vehicle_operations,production_units,integer,one row per quarter-model group,Vehicles produced,units,Tesla production and delivery releases
+fact_vehicle_operations,deliveries_units,integer,one row per quarter-model group,Vehicles delivered,units,Tesla production and delivery releases
+fact_vehicle_operations,lease_accounting_pct,number,one row per quarter-model group,Percent of deliveries subject to operating lease accounting,percent,Tesla production and delivery releases
+fact_geographic_revenue,quarter_id,text,one row per quarter-geography,Quarter foreign key,YYYYQ#,dim_period
+fact_geographic_revenue,geography_id,text,one row per quarter-geography,Geography foreign key,US/CN/OI,dim_geography
+fact_geographic_revenue,revenue_m,number,one row per quarter-geography,Revenue based on sales location,USD millions,Tesla SEC disclosures
+fact_geographic_revenue,derived_flag,boolean,one row per quarter-geography,Marks values calculated from public disclosures,true/false,metadata
