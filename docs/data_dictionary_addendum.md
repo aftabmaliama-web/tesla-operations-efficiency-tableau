@@ -1,6 +1,6 @@
 # Data Dictionary Addendum
 
-This addendum documents five provenance and derivation fields present in the fact tables. Together with `data/data_dictionary.csv`, it provides complete field coverage for validation and workbook maintenance.
+This addendum documents five provenance and derivation fields in the fact tables. Together with `data/data_dictionary.csv`, it covers every field used by validation and the workbook.
 
 The machine-readable definitions are in `data_dictionary_addendum.json`.
 

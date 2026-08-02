@@ -3520,7 +3520,7 @@
         </zone>
         <zone h='4300' id='11' type-v2='text' w='13000' x='38500' y='10500'>
           <formatted-text>
-            <run bold='true' fontcolor='#5C5E62' fontname='Arial' fontsize='8'>P–D GAP</run>
+            <run bold='true' fontcolor='#5C5E62' fontname='Arial' fontsize='8'>P-D GAP</run>
             <run fontcolor='#5C5E62' fontname='Arial' fontsize='7'>&#10;Latest quarter</run>
           </formatted-text>
           <zone-style>
@@ -3851,7 +3851,7 @@
         </zone>
         <zone h='5600' id='39' type-v2='text' w='48000' x='1000' y='70500'>
           <formatted-text>
-            <run bold='true' fontcolor='#171A20' fontname='Arial' fontsize='12'>Production–Delivery Gap by Model Group</run>
+            <run bold='true' fontcolor='#171A20' fontname='Arial' fontsize='12'>Production-Delivery Gap by Model Group</run>
             <run fontcolor='#5C5E62' fontname='Arial' fontsize='9'>&#10;Above zero: inventory build · below zero: inventory drawdown</run>
           </formatted-text>
           <zone-style>

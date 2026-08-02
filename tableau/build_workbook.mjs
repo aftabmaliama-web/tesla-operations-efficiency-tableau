@@ -233,7 +233,7 @@ const worksheetSpecs = [
   { name: "Executive KPI - Delivery Growth YoY", displayTitle: "DELIVERY GROWTH", displaySubtitle: "YoY headline", type: "text", measure: "Latest Delivery Growth YoY" },
   { name: "Executive KPI - Delivery Growth QoQ", displayTitle: "QOQ CONTEXT", type: "text", measure: "Latest Delivery Growth QoQ", markFontSize: 19 },
   { name: "Executive KPI - Total Production", displayTitle: "PRODUCTION", displaySubtitle: "Latest quarter", type: "text", measure: "Total Production", filterLatest: true },
-  { name: "Executive KPI - Gap Signal", displayTitle: "P–D GAP", displaySubtitle: "Latest quarter", type: "text", measure: "Production-Delivery Gap", filterLatest: true, markFontSize: 22 },
+  { name: "Executive KPI - Gap Signal", displayTitle: "P-D GAP", displaySubtitle: "Latest quarter", type: "text", measure: "Production-Delivery Gap", filterLatest: true, markFontSize: 22 },
   { name: "Executive KPI - Gross Margin", displayTitle: "GROSS MARGIN", displaySubtitle: "Percentage points", type: "text", measure: "gross_margin_pct", aggregation: "Avg", filterLatest: true },
   { name: "Executive KPI - Operating Margin", displayTitle: "OPERATING MARGIN", displaySubtitle: "Percentage points", type: "text", measure: "operating_margin_pct", aggregation: "Avg", filterLatest: true },
   { name: "Executive KPI - Free Cash Flow", displayTitle: "FREE CASH FLOW", displaySubtitle: "Latest quarter · USD millions", type: "text", measure: "free_cash_flow_m", filterLatest: true },
@@ -246,7 +246,7 @@ const worksheetSpecs = [
   { name: "Vehicle - Conversion Ratio", displayTitle: "Delivery Conversion Ratio", displaySubtitle: "Deliveries ÷ production", type: "line", x: "period_start", measure: "Delivery Conversion Ratio" },
   { name: "Vehicle - Production Mix", displayTitle: "Production Mix", displaySubtitle: "Model-group contribution to total production", type: "stacked", x: "period_start", measure: "Total Production", color: "model_group_name" },
   { name: "Vehicle - Delivery Mix", displayTitle: "Delivery Mix", displaySubtitle: "Model-group contribution to total deliveries", type: "stacked", x: "period_start", measure: "Total Deliveries", color: "model_group_name" },
-  { name: "Vehicle - Gap by Model Group", displayTitle: "Production–Delivery Gap by Model Group", displaySubtitle: "Above zero: inventory build · below zero: inventory drawdown", type: "stacked", x: "period_start", measure: "Production-Delivery Gap", color: "model_group_name", tooltipFields: ["Production-Delivery Gap %", "Production-Delivery Signal"] },
+  { name: "Vehicle - Gap by Model Group", displayTitle: "Production-Delivery Gap by Model Group", displaySubtitle: "Above zero: inventory build · below zero: inventory drawdown", type: "stacked", x: "period_start", measure: "Production-Delivery Gap", color: "model_group_name", tooltipFields: ["Production-Delivery Gap %", "Production-Delivery Signal"] },
   { name: "Vehicle - Delivery Growth", displayTitle: "Delivery Growth", displaySubtitle: "YoY headline · QoQ comparison", type: "combo", x: "period_start", measures: ["Delivery Growth YoY", "Delivery Growth QoQ"], marks: ["Line", "Line"] },
 
   { name: "Economics KPI - Total Revenue", displayTitle: "REVENUE", displaySubtitle: "Latest quarter · USD millions", type: "text", measure: "total_revenue_m", filterLatest: true, markFontSize: 22 },

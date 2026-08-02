@@ -101,7 +101,7 @@ $4,697 million operating cash flow
 
 1. `gross_margin_pct` and `operating_margin_pct` are stored as percentage points: `16.3` means 16.3%, not 0.163. Tableau uses a numeric format with a literal percent suffix.
 2. Q4 2025 geography is derived, explicitly flagged, and is visually identified with a † indicator, dashboard footnote, and provenance tooltip fields.
-3. Automotive Revenue per Delivery Proxy is a derived operating proxy rather than a disclosed average selling price.
+3. Automotive Revenue per Delivery Proxy is a calculated operating measure, not a reported average selling price.
 4. `docs/data_dictionary_addendum.json` defines the five provenance fields outside the base dictionary:
    - `fact_quarterly_company.source_financial_id`
    - `fact_quarterly_company.source_operations_id`
@@ -109,4 +109,4 @@ $4,697 million operating cash flow
    - `fact_geographic_revenue.derivation_note`
    - `fact_geographic_revenue.source_id`
 
-The addendum and base dictionary provide complete coverage of the workbook fields.
+The addendum and base dictionary cover all workbook fields.

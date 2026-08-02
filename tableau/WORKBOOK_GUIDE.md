@@ -50,7 +50,7 @@ KPI cards use `Latest Complete Quarter`, derived from the maximum available `sor
 - Black, white, and neutral-gray foundation
 - Red reserved for limited emphasis
 - Enlarged KPI values, chart headings, axes, and legends
-- Compact labels designed to avoid wrapping at the presentation size
+- Compact labels avoid wrapping at the presentation size
 
 ## Validation
 

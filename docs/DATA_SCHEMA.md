@@ -55,7 +55,7 @@ One row per quarter x geography. Revenue by sales location.
 - FCF Margin = [free_cash_flow_m] / [total_revenue_m]
 - Energy Deployment Growth QoQ = current quarter GWh / prior quarter GWh - 1
 
-`Automotive Revenue per Delivery Proxy` is a broad operating proxy rather than Tesla's disclosed average selling price. The field name and dashboard label retain `Proxy`.
+`Automotive Revenue per Delivery Proxy` divides reported automotive revenue by deliveries. Tesla does not report it as an average selling price, so the field name and dashboard label retain `Proxy`.
 
 ## Dashboard architecture
 1. Executive Pulse

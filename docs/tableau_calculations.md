@@ -130,7 +130,7 @@ END
 ```
 
 Format: `$#,##0` per vehicle.  
-This field is used at quarterly grain or with a single-quarter filter. It is a broad revenue-per-delivery proxy that includes Tesla's disclosed automotive revenue categories rather than a disclosed average selling price. Every label retains `Proxy`.
+Use this field at quarterly grain or with a single-quarter filter. It divides Tesla's disclosed automotive revenue by deliveries. It is not a reported average selling price, so every label retains `Proxy`.
 
 ## 11. Geographic Revenue Share
 
@@ -158,7 +158,7 @@ END
 ```
 
 Format: `0.0%`.  
-Negative values are valid. Display Q2 2026 as negative rather than suppressing it.
+Negative values are valid. Q2 2026 remains negative in the dashboard.
 
 ## 13. Energy Deployment Growth QoQ
 

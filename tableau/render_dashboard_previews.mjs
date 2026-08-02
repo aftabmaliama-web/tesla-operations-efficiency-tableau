@@ -491,7 +491,7 @@ function gapByModelPanel(x, y, w, h) {
     y,
     w,
     h,
-    "Production–Delivery Gap by Model Group",
+    "Production-Delivery Gap by Model Group",
     "Above zero = inventory build signal · below zero = inventory drawdown signal",
   );
   svg += `<rect x="${left}" y="${top}" width="${plotW}" height="${plotH / 2}" fill="#F7F8F8"/>`;
@@ -557,7 +557,7 @@ function executiveDashboard() {
     {
       x: 579,
       w: 188,
-      label: "Prod.–Delivery Gap",
+      label: "Prod.-Delivery Gap",
       value: `−${fmtUnits(Math.abs(latestOps.gap))}`,
       context: "inventory drawdown signal",
       neutral: true,
@@ -619,7 +619,7 @@ function executiveDashboard() {
     <rect x="28" y="642" width="1384" height="224" rx="5" fill="${C.wash}" stroke="${C.line}"/>
     <text x="48" y="672" class="eyebrow">EXECUTIVE SUMMARY</text>
     <text x="48" y="711" font-size="24" font-weight="700">${esc(latestQuarterLabel)} deliveries exceeded production by ${fmtUnits(Math.abs(latestOps.gap))} units.</text>
-    <text x="48" y="739" font-size="14" fill="${C.muted}">This is an inventory drawdown signal—not an inherently positive or adverse condition.</text>
+    <text x="48" y="739" font-size="14" fill="${C.muted}">This indicates inventory drawdown. It is not automatically positive or adverse.</text>
     <line x1="48" y1="762" x2="1390" y2="762" stroke="${C.line}"/>
     <text x="48" y="794" font-size="13" font-weight="700">${fmtPct(latestOps.yoyGrowth)} YoY</text>
     <text x="137" y="794" font-size="13" fill="${C.muted}">delivery growth</text>

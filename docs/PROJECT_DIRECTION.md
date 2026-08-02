@@ -75,7 +75,7 @@ Visual specifications:
 - Direct labels where practical
 - No decorative automotive imagery unless it adds analytical value
 
-The presentation is designed as an internal executive operating review.
+The presentation follows an internal executive operating review format.
 
 ## Analytical scope
 
@@ -83,6 +83,6 @@ The presentation is designed as an internal executive operating review.
 - Dataset window: Q1 2025 through Q2 2026
 - Operational throughput, company economics, energy deployment, and reported geography
 - Derived values identified through visible notes and source metadata
-- Automotive revenue per delivery presented as an operating proxy rather than a disclosed average selling price
+- Automotive revenue per delivery labeled as an operating proxy, not a reported average selling price
 
 Valuation, stock-price forecasting, and estimated regional vehicle deliveries are outside the analysis.
